@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.0
+Added publish_types setting to be able to control the types of publishes that can be added to a new project
+
 # v1.0.0
 Initial release of the Mari project manager app
 
@@ -14,4 +17,6 @@ Initial release of the Mari project manager app
 
 # v0.0.4
 Test release
+
+
 
