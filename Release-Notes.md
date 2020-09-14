@@ -4,6 +4,8 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.2.2
+**2020-Sep-14**
+
 Fixes a warning in Mari 4.6.
 
 # v1.2.1
